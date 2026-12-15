@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1010"
+     viewBox="0 0 840 1010" lang="zh-Hant">
+<title>埔里探索地圖｜四個主景點與八處周邊好去處</title>
+<desc>可點選地名開啟 Google Maps。各區依地理方位概略排列，非等比例街道圖。</desc>
+<defs>
+  <pattern id="paper" width="19" height="17" patternUnits="userSpaceOnUse">
+    <rect width="19" height="17" fill="#fbf4df"/>
+    <circle cx="3" cy="5" r=".7" fill="#bc9a63" opacity=".2"/>
+    <path d="M11 13l3-1" stroke="#beab80" opacity=".18"/>
+  </pattern>
+  <g id="jar" stroke="#664536" stroke-width="1.6">
+    <path d="M18 9h23l-2 8q17 8 12 26-2 9-21 10Q10 52 8 41 5 25 20 17z" fill="#b7784f"/>
+    <path d="M16 8q12-6 28 0l-2 7-11-2-8 4-9-3z" fill="#ac423e"/>
+    <path d="m30 21 11 11-11 12-11-12z" fill="#f3c17c"/>
+    <text x="30" y="37" text-anchor="middle" font-size="13" stroke="none">酒</text>
+  </g>
+  <g id="noodles" stroke="#765440" stroke-width="1.6">
+    <path d="M5 31q4 21 25 22 21-2 25-22z" fill="#cadbdd"/>
+    <ellipse cx="30" cy="31" rx="25" ry="7" fill="#f6d99c"/>
+    <path d="M10 32q7-15 14-2t14-1q5-10 11 1M13 34q8-10 15-1t15-1"
+          fill="none" stroke="#be8d49" stroke-width="2"/>
+    <path d="m30 28 25-24m-19 24L59 6" stroke="#875630" stroke-width="2.5"/>
+    <path d="m19 27 6-3m6 3 5-3" stroke="#68834c" stroke-width="3"/>
+  </g>
+  <g id="pot" stroke="#664839" stroke-width="1.8">
+    <path d="M7 26h46l-4 19q-17 11-38 0z" fill="#98623f"/>
+    <path d="M8 30q-12-5-6 5l8 2m42-7q12-5 6 5l-8 2" fill="none"/>
+    <ellipse cx="30" cy="26" rx="23" ry="7" fill="#b67a46"/>
+    <path d="m15 26 8-5 5 5-8 4zm19-1 7-5 5 4-6 5z" fill="#e5ae6c"/>
+    <path d="M20 17q6-5 0-10m13 10q6-6 0-13" fill="none" stroke="#ac9b7c"/>
+  </g>
+  <g id="temple" stroke="#704936" stroke-width="1.7">
+    <path d="M10 28h40v23H10z" fill="#e9b776"/>
+    <path d="M4 27q10 1 18-10h16q9 10 18 10l-4 4H8z" fill="#a0493f"/>
+    <path d="M11 17q10 0 19-10 9 10 19 10l-3 3H14z" fill="#bd6950"/>
+    <path d="M17 32v17m25-17v17" stroke="#a53d35" stroke-width="4"/>
+    <path d="M25 51V36h10v15" fill="#654736"/>
+  </g>
+  <g id="ice" stroke="#766453" stroke-width="1.5">
+    <path d="M6 33q5 19 24 20 18-2 24-20z" fill="#a4c6d2"/>
+    <path d="M8 33q2-9 9-10 2-11 12-9 11-5 15 9 7 0 9 10z" fill="#fff8e5"/>
+    <circle cx="21" cy="27" r="4" fill="#e6ad48"/>
+    <circle cx="33" cy="20" r="4" fill="#bf5960"/>
+    <circle cx="39" cy="30" r="4" fill="#909954"/>
+    <path d="m42 22 12-17" stroke="#8e9290" stroke-width="3"/>
+  </g>
+  <g id="jerky" stroke="#704738" stroke-width="1.5">
+    <ellipse cx="30" cy="40" rx="27" ry="10" fill="#e7dac2"/>
+    <path d="m8 35 19-15 23 9-18 16z" fill="#aa5940"/>
+    <path d="m13 28 21-14 18 8-19 15z" fill="#b86a49"/>
+    <path d="m23 26 10-7m-4 11 13-9m-6 10 9-6" stroke="#e2a074"/>
+  </g>
+  <g id="sheets" stroke="#8b714b" stroke-width="1.6">
+    <path d="m5 42 11-31 35 5-10 33z" fill="#dfc99e"/>
+    <path d="m12 42 12-33 32 6-10 32z" fill="#fff5d8"/>
+    <path d="m26 20 21 4m-23 3 19 4m-22 3 17 3" stroke="#c1ae83"/>
+  </g>
+  <g id="choc" stroke="#69432f" stroke-width="1.6">
+    <path d="m5 33 30-22 21 13-30 24z" fill="#87563e"/>
+    <path d="m5 33 21 15v5L5 39zm21 15 30-24v6L26 53z" fill="#64422f"/>
+    <path d="m16 25 21 15m-11-23 21 15m-32 8 30-23" fill="none" stroke="#c18a65"/>
+  </g>
+  <g id="breakfast" stroke="#886843" stroke-width="1.6">
+    <path d="m34 15 19 1-3 32H38z" fill="#fff6d9"/>
+    <ellipse cx="44" cy="16" rx="10" ry="3" fill="#e6d8ac"/>
+    <path d="M5 43 26 16q6-3 7 3L12 47q-6 3-7-4z" fill="#dda451"/>
+    <path d="m9 43 18-23" stroke="#b47a3e"/>
+  </g>
+  <g id="dome" stroke="#765f45" stroke-width="1.6">
+    <path d="m3 22 26-12 28 11-26 11z" fill="#bdbfa5"/>
+    <path d="m6 23 25 9 22-9v21l-22 9-25-9z" fill="#f2e7c8"/>
+    <path d="M11 26v19m6-17v19m7-17v19m8-16v18m7-21v18m7-21v18" stroke="#b79869" stroke-width="2.6"/>
+  </g>
+  <g id="house" stroke="#785b41" stroke-width="1.6">
+    <path d="M8 28h37v22H8z" fill="#eed7aa"/>
+    <path d="m4 28 22-19 23 19z" fill="#a8684e"/>
+    <path d="M23 50V35h10v15" fill="#ab8860"/>
+    <path d="M48 49q-2-15 7-25-1 15-7 17" fill="#879a68"/>
+  </g>
+  <g id="dish" stroke="#7a6246" stroke-width="1.6">
+    <ellipse cx="30" cy="36" rx="27" ry="14" fill="#cfdbcf"/>
+    <ellipse cx="30" cy="35" rx="21" ry="9" fill="#fff7df"/>
+    <path d="M13 35q2-15 11-6 3-14 11-4 10-4 10 7-13 11-32 3z" fill="#8da365"/>
+    <circle cx="26" cy="33" r="4" fill="#c9694f"/>
+    <circle cx="38" cy="32" r="3.5" fill="#e1ab52"/>
+  </g>
+</defs>
+<style>
+  text{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;fill:#503c2a}
+  .title{font-size:45px;font-weight:bold;letter-spacing:5px}
+  .sub{font-size:18px;letter-spacing:2px}
+  .panel{fill:#fff9e9;stroke:#b8a078;stroke-width:1.5}
+  .band{fill:#ead9ae;stroke:#b3996b;stroke-width:1}
+  .area{font-size:16px;letter-spacing:2px}
+  .main{font-size:23px;font-weight:bold}
+  .shop{font-size:17px;font-weight:bold}
+  .addr{font-size:14px;fill:#735f48}
+  .mark{fill:#b84147}
+  .foot{font-size:15px}
+  a:hover text:not(.mark){fill:#953f35;text-decoration:underline}
+</style>
+
+<!-- 紙質底紋、雙線框及標題卷軸 -->
+<rect width="840" height="1010" fill="url(#paper)"/>
+<g fill="none" stroke="#8c7251">
+  <rect x="14" y="14" width="812" height="982" stroke-width="2.4"/>
+  <rect x="21" y="21" width="798" height="968"/>
+</g>
+<g stroke="#907653" stroke-width="2">
+  <path d="m142 68-56 8 19 20-12 28 77-9m528-47 56 8-19 20 12 28-77-9" fill="#dfc99f"/>
+  <path d="M137 58Q420 12 703 58l-9 62q-274-36-548 0z" fill="#f3e3bd"/>
+</g>
+<text x="420" y="88" text-anchor="middle" class="title">埔里探索地圖</text>
+<text x="420" y="147" text-anchor="middle" class="sub">四個主景點・八處周邊好去處</text>
+
+<!-- 指北針與遠山，僅作裝飾，不代表道路或河道 -->
+<g transform="translate(769 167)">
+  <circle r="20" fill="none" stroke="#99815c"/>
+  <path d="M0-29 6-5 0 0-6-5zM0 0l5 6-5 22-5-22z" fill="#8a6e4c"/>
+  <path d="M-25 0l20-5 5 5-5 5zM0 0l5-5 20 5-20 5z" fill="#c7ac80"/>
+  <text x="0" y="-34" text-anchor="middle" font-size="15">N</text>
+</g>
+<path d="m34 219 61-48 19 14 29-28 53 45 29-17 51 34z" fill="#c6d3b9"/>
+<path d="m42 220 58-30 26 11 21-20 57 39z" fill="#a5bbaa"/>
+<text x="420" y="203" text-anchor="middle" class="foot">點選地名或插圖，即可在 Google Maps 查看</text>
+
+<!-- 西側：鐵山／愛蘭 -->
+<g transform="translate(38 245)">
+  <rect class="panel" width="371" height="290" rx="12"/>
+  <path class="band" d="M0 11Q0 0 12 0h347q12 0 12 11v27H0z"/>
+  <text class="area" x="18" y="26">鐵山・愛蘭｜手工造紙</text>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=廣興紙寮+南投縣埔里鎮鐵山路310號" target="_blank">
+    <use href="#sheets" x="12" y="55"/>
+    <text class="main" x="80" y="81"><tspan class="mark">★</tspan> ③ 廣興紙寮</text>
+    <text class="addr" x="81" y="107">鐵山里鐵山路310號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=烏牛欄手作巧克力花園+埔里鎮鐵山一巷2號" target="_blank">
+    <use href="#choc" x="12" y="135"/>
+    <text class="shop" x="80" y="162"><tspan class="mark">♥</tspan> 烏牛欄手作巧克力花園</text>
+    <text class="addr" x="81" y="187">鐵山一巷2號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=愛蘭早點達人+埔里鎮鐵山路160號" target="_blank">
+    <use href="#breakfast" x="12" y="212"/>
+    <text class="shop" x="80" y="240"><tspan class="mark">♥</tspan> 愛蘭早點達人</text>
+    <text class="addr" x="81" y="265">愛蘭里鐵山路160號</text>
+  </a>
+</g>
+
+<!-- 市區：酒廠 -->
+<g transform="translate(431 245)">
+  <rect class="panel" width="371" height="290" rx="12"/>
+  <path class="band" d="M0 11Q0 0 12 0h347q12 0 12 11v27H0z"/>
+  <text class="area" x="18" y="26">埔里市區｜中山路三段</text>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=臺灣菸酒股份有限公司埔里觀光酒廠" target="_blank">
+    <use href="#jar" x="12" y="55"/>
+    <text class="main" x="80" y="81"><tspan class="mark">★</tspan> ① 埔里酒廠</text>
+    <text class="addr" x="81" y="107">中山路三段219號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=埔里振松記米粉+埔里鎮中山路三段215號" target="_blank">
+    <use href="#noodles" x="12" y="135"/>
+    <text class="shop" x="80" y="162"><tspan class="mark">♥</tspan> 埔里振松記米粉</text>
+    <text class="addr" x="81" y="187">薰化里中山路三段215號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=食ㄧ食補薑母鴨+埔里鎮中山路三段207號" target="_blank">
+    <use href="#pot" x="12" y="212"/>
+    <text class="shop" x="80" y="240"><tspan class="mark">♥</tspan> 食ㄧ食補薑母鴨</text>
+    <text class="addr" x="81" y="265">薰化里中山路三段207號</text>
+  </a>
+</g>
+
+<!-- 西南側：桃米 -->
+<g transform="translate(38 567)">
+  <rect class="panel" width="371" height="290" rx="12"/>
+  <path class="band" d="M0 11Q0 0 12 0h347q12 0 12 11v27H0z"/>
+  <text class="area" x="18" y="26">桃米｜生態聚落</text>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=紙教堂+埔里鎮桃米巷52-12號" target="_blank">
+    <use href="#dome" x="12" y="55"/>
+    <text class="main" x="80" y="81"><tspan class="mark">★</tspan> ④ 紙教堂</text>
+    <text class="addr" x="81" y="107">桃米里桃米巷52-12號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=埔里草本生活家民宿%26餐廳+埔里鎮桃米巷67之5號" target="_blank">
+    <use href="#house" x="12" y="135"/>
+    <text class="shop" x="80" y="162"><tspan class="mark">♥</tspan> 埔里草本生活家民宿&amp;餐廳</text>
+    <text class="addr" x="81" y="187">桃米里桃米巷67之5號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=有水居創意餐坊+埔里鎮桃米巷31-6號" target="_blank">
+    <use href="#dish" x="12" y="212"/>
+    <text class="shop" x="80" y="240"><tspan class="mark">♥</tspan> 有水居創意餐坊</text>
+    <text class="addr" x="81" y="265">桃米里桃米巷31-6號（親水公園旁）</text>
+  </a>
+</g>
+
+<!-- 市區：恆吉宮 -->
+<g transform="translate(431 567)">
+  <rect class="panel" width="371" height="290" rx="12"/>
+  <path class="band" d="M0 11Q0 0 12 0h347q12 0 12 11v27H0z"/>
+  <text class="area" x="18" y="26">埔里市區｜南興街・南盛街</text>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=恆吉宮+埔里鎮南興街367號" target="_blank">
+    <use href="#temple" x="12" y="55"/>
+    <text class="main" x="80" y="81"><tspan class="mark">★</tspan> ② 恆吉宮</text>
+    <text class="addr" x="81" y="107">南興街367號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=虎甲製冰所+埔里鎮南興街110號" target="_blank">
+    <use href="#ice" x="12" y="135"/>
+    <text class="shop" x="80" y="162"><tspan class="mark">♥</tspan> 虎甲製冰所</text>
+    <text class="addr" x="81" y="187">同聲里南興街110號</text>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=陳玉珍肉脯+埔里鎮南盛街100號" target="_blank">
+    <use href="#jerky" x="12" y="212"/>
+    <text class="shop" x="80" y="240"><tspan class="mark">♥</tspan> 陳玉珍肉脯</text>
+    <text class="addr" x="81" y="265">南門里南盛街100號</text>
+  </a>
+</g>
+
+<path d="M42 892h756" stroke="#b9a17b"/>
+<text x="44" y="924" font-size="21" font-weight="bold">地圖指南</text>
+<text x="177" y="924" font-size="18"><tspan class="mark">★</tspan> 主景點</text>
+<text x="301" y="924" font-size="18"><tspan class="mark">♥</tspan> 週邊副景點</text>
+<text x="44" y="960" class="foot">南投縣埔里鎮｜分區導覽・非等比例圖｜實際位置與路線請點選地點查看</text>
+</svg>
